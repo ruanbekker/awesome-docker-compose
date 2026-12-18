@@ -114,6 +114,7 @@
 ## Similar Projects
 
 - [dominikhoebert/docker-projects](https://github.com/dominikhoebert/docker-projects)
+- [Selfhost Recipes](https://selfhostrecipes.com/) - About 600 Docker Compose recipes for self-hosted apps, version-pinned and boot-tested in CI.
 
 ## Stargazers over time
 
